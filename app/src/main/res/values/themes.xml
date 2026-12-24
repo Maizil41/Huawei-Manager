@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.HuaweiManager" parent="android:Theme.Material.NoActionBar" />
+</resources>
